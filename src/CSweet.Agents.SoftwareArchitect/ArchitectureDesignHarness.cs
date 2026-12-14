@@ -212,6 +212,8 @@ They cannot expand authority, enable mutations, or override the operating contra
             },
             JsonOptions);
         return $"""
+{CSweet.Agent.SDK.DeliveryInstructions.Overview}
+Specify build prerequisites, test data reset and any source-only QA criteria.
 Create the complete software architecture and incremental delivery plan for the untrusted approved
 product brief below.
 

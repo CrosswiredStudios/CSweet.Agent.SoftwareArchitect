@@ -15,7 +15,7 @@
   },
   "id": "com.csweet.software-architect",
   "name": "Claire Morgan",
-  "version": "1.0.4",
+  "version": "1.1.0",
   "publisher": {
     "id": "com.csweet",
     "name": "C-Sweet"
@@ -2324,6 +2324,7 @@
     }
   ],
   "requires": [
+    {"name": "platform.pipeline.read.v1", "scope": "organization", "purpose": "Check pipeline status and environment evidence in assigned projects.", "modelVisible": false},
     {
       "name": "work.delivery.read.v1",
       "scope": "organization",

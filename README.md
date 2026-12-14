@@ -1,6 +1,6 @@
 # C-Sweet Software Architect
 
-First-party C-Sweet Software Architect agent, version `1.0.4`, built on .NET 10,
+First-party C-Sweet Software Architect agent, version `1.1.0`, built on .NET 10,
 `CSweet.Agent.SDK` 4.2.0, Microsoft Agent Framework Harness 1.15.0, and manifest protocol v2.
 
 The agent converts approved product requirements into maintainable system designs, incremental
@@ -148,3 +148,7 @@ Packages stay local to the job and are never pushed to NuGet. The job summary an
 artifact record origins, source commits and SHA-256 hashes. Private source repositories require the optional
 `CSWEET_DEPENDENCY_READ_TOKEN` Actions secret with read access to the dependency repositories.
 Run `python3 scripts/test-ci-dependencies.py` for the offline resolver regression tests.
+
+## Project pipelines (1.1.0)
+
+Use shared SDK guidance for automated builds, last healthy Development versions and independent review of pinned QA candidates. Review `platform.pipeline.read.v1` when updating the installation.
