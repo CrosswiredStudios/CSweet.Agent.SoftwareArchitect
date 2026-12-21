@@ -1,7 +1,7 @@
 # C-Sweet Software Architect
 
-First-party C-Sweet Software Architect agent, version `1.1.0`, built on .NET 10,
-`CSweet.Agent.SDK` 4.2.0, Microsoft Agent Framework Harness 1.15.0, and manifest protocol v2.
+First-party C-Sweet Software Architect agent, version `1.2.0`, built on .NET 10,
+`CSweet.Agent.SDK` 5.69.0, Microsoft Agent Framework Harness 1.15.0, and manifest protocol v2.
 
 The agent converts approved product requirements into maintainable system designs, incremental
 sprint plans, and developer-ready tickets. Product and Project Managers retain ownership of
@@ -152,3 +152,7 @@ Run `python3 scripts/test-ci-dependencies.py` for the offline resolver regressio
 ## Project pipelines (1.1.0)
 
 Use shared SDK guidance for automated builds, last healthy Development versions and independent review of pinned QA candidates. Review `platform.pipeline.read.v1` when updating the installation.
+
+## Git history in [version 1.2.0](releases/1.2.0.md)
+
+Use `git_blame` to trace assigned lines to their last edit and `git_show` to inspect the commit message, first-parent patch and accessible tickets. Both tools use the read-only `git.history.read.v1` capability in Agent SDK 5.69.0. History provides context only. It grants no approval or write access.

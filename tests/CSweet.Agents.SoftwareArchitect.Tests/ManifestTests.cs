@@ -114,6 +114,7 @@ public sealed class ManifestTests
                 WorkSprintCapabilities.ReadReports,
                 WorkOrchestrationCapabilities.Read,
                 WorkOrchestrationCapabilities.Retry,
+                GitWorkspaceCapabilities.History,
                 GitMergeCapabilities.Review,
                 GitMergeCapabilities.Authorize,
                 SourceControlCapabilities.ProvisionRepository,

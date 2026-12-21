@@ -15,7 +15,7 @@
   },
   "id": "com.csweet.software-architect",
   "name": "Claire Morgan",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "publisher": {
     "id": "com.csweet",
     "name": "C-Sweet"
@@ -2615,6 +2615,12 @@
       "scope": "work-item",
       "purpose": "Request an exact governed retry when acting as the assigned counterpart",
       "modelVisible": false
+    },
+    {
+      "name": "git.history.read.v1",
+      "scope": "work-item",
+      "modelVisible": false,
+      "purpose": "Trace lines and inspect changes in the assigned ticket's authorized Git ancestry."
     },
     {
       "name": "git.merge.review.v2",
