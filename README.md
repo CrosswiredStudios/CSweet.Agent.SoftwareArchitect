@@ -1,5 +1,7 @@
 # C-Sweet Software Architect
 
+[Version 1.3.0](releases/1.3.0.md) uses SDK 5.80.0 for shared ticket discussions and recovery within existing permissions.
+
 First-party C-Sweet Software Architect agent, version `1.2.1`, built on .NET 10,
 `CSweet.Agent.SDK` 5.70.0, Microsoft Agent Framework Harness 1.15.0, and manifest protocol v2.
 
